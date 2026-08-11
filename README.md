@@ -62,7 +62,6 @@
 ```bash
 pip install -r requirements.txt
 jupyter notebook breast_cancer_analysis.ipynb
- A brief description of what you did (e.g., Exploratory Data Analysis on X dataset). 
-   - *Key Tech:* `Pandas`, `Matplotlib`, `Seaborn`
+
 2. **[Predicting heart attacks]**: Predicting X using Machine Learning.
    - *Key Tech:* `Scikit-learn`, `NumPy`
