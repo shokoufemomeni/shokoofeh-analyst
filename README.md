@@ -8,7 +8,7 @@
 ---
 
 ### 🚀 About Me
-- 🔭 I’m currently working on **[Predicting heart attacks]**.
+- 🔭 I’m currently working on **[Predicting Heart Attacks]**.
 - 🌱 I’m currently learning advanced **Machine Learning** and **Deep Learning** techniques.
 - 👯 I’m looking to collaborate on **Data Visualization** and **Open Source Data Science** projects.
 - 💬 Ask me about **Python, Pandas, and Data Cleaning**.
