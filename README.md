@@ -30,14 +30,14 @@
 ---
 ### 📂 Featured Projects
 
-1. **[Project Name 1]**:# 🔬 تحلیل و پیش‌بینی سرطان پستان
+1. **[Project Name 1]**:# 🔬 تحلیل و پیش‌بینی سکته قلبی
 
 ![Python](https://img.shields.io/badge/Python-3.9-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3-orange)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
 ## 📌 معرفی پروژه
-این پروژه یک **تحلیل کامل روند** تشخیص سرطان پستان با استفاده از داده‌های Wisconsin است. با مقایسه دو الگوریتم طبقه‌بندی، بهترین مدل برای تشخیص تومورهای بدخیم شناسایی می‌شود.
+این پروژه یک **تحلیل کامل روند** پیش بینی حمله قلبی است.
 
 ## 🛠️ تکنولوژی‌های استفاده‌شده
 | کتابخانه | کاربرد |
