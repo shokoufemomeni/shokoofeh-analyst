@@ -1,67 +1,43 @@
-# Hi there, I'm Shokoufeh! 👋 
-### 📊 Data Analyst | Python Enthusiast | Data Science Explorer
+# Hi there, I'm Shokoufeh!  
+### Data Analyst | Python Enthusiast | Data Science Explorer
 
-<p align="left">
-<img src="https://komarev.com/ghpvc/?username=shokoufeh analyst&label=Profile%20views&color=0e75b6&style=flat" alt="views" />
-</p>
+## 🧠 مراحل اجرا (Methodology)
+
+این پروژه از مراحل زیر برای ساخت مدل استفاده کرده است:
+
+### ۱. بارگذاری و بررسی داده‌ها 📥
+- بارگذاری فایل CSV داده‌های بیماران
+- جدا کردن متغیر هدف (`c` - وجود یا عدم وجود بیماری) از ویژگی‌ها
+- شناسایی ۱۳ ستون عددی برای پردازش
+
+### ۲. تقسیم داده‌ها به آموزش و تست ✂️
+- استفاده از `train_test_split` با نسبت ۸۰/۲۰
+- استفاده از `stratify` برای حفظ تعادل کلاس‌ها در داده‌های آموزش و تست
+
+### ۳. مدیریت داده‌های پرت (Outlier Handling) 📉
+- استفاده از **Winsorization** برای محدود کردن مقادیر پرت
+- مقادیر بین صدک ۵٪ و ۹۵٪ برای هر ستون عددی
+
+### ۴. مدیریت داده‌های مفقود (Missing Data) 🕳️
+- پر کردن مقادیر مفقود با **میانه** (Median) هر ستون
+
+### ۵. مقیاس‌گذاری ویژگی‌ها (Feature Scaling) 📏
+- استفاده از **RobustScaler** که نسبت به داده‌های پرت مقاوم است
+- مناسب برای داده‌های پزشکی که اغلب دارای مقادیر پرت هستند
+
+### ۶. آموزش مدل Random Forest 🤖
+- استفاده از ۱۰۰ درخت تصمیم (`n_estimators=100`)
+- `random_state=42` برای قابلیت تکرارپذیری نتایج
 
 ---
 
-### 🚀 About Me
-- 🔭 I’m currently working on **[Predicting Heart Attacks]**.
-- 🌱 I’m currently learning advanced **Machine Learning** and **Deep Learning** techniques.
-- 👯 I’m looking to collaborate on **Data Visualization** and **Open Source Data Science** projects.
-- 💬 Ask me about **Python, Pandas, and Data Cleaning**.
-- 📫 How to reach me: **shokoufe.momeni@gmail.com**
+## 📈 نتایج و ارزیابی (Results)
 
-### 🛠 Tech Stack
-**Languages & Tools:**
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Jupyter Notebook](https://img.shields.io/badge/jupyter-%23FA0F00.svg?style=for-the-badge&logo=jupyter&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+### معیارهای ارزیابی مدل
 
-### 📊 GitHub Stats
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=shokoufeh analyst&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=shokoufeh analyst&layout=compact&theme=radical)
-
----
-### 📂 Featured Projects
-
-1. **[Project Name 1]**:# 🔬 تحلیل و پیش‌بینی سکته قلبی
-
-![Python](https://img.shields.io/badge/Python-3.9-blue)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-1.3-orange)
-![License](https://img.shields.io/badge/License-MIT-green)
-
-## 📌 معرفی پروژه
-این پروژه یک **تحلیل کامل روند** پیش بینی حمله قلبی است.
-
-## 🛠️ تکنولوژی‌های استفاده‌شده
-| کتابخانه | کاربرد |
-|----------|--------|
-| Pandas | پاک‌سازی و مدیریت داده |
-| NumPy | محاسبات عددی |
-| Matplotlib / Seaborn | مصورسازی داده |
-| Scikit-learn | مدل‌سازی و ارزیابی |
-
-## 📊 نتایج
-| مدل | دقت (Accuracy) | AUC |
-|-----|----------------|-----|
-| Logistic Regression | 97% | 0.99 |
-| Random Forest | 96% | 0.99 |
-
-## 📈 نمودارها
-![توزیع کلاس‌ها](images/class_distribution.png)
-![همبستگی ویژگی‌ها](images/feature_correlation.png)
-![ماتریس درهم‌ریختگی](images/confusion_matrix.png)
-
-## 🚀 نحوه اجرا
-```bash
-pip install -r requirements.txt
-jupyter notebook breast_cancer_analysis.ipynb
-
-2. **[Predicting heart attacks]**: Predicting X using Machine Learning.
-   - *Key Tech:* `Scikit-learn`, `NumPy`
+| معیار | مقدار |
+|-------|-------|
+| **دقت (Accuracy)** | ۸۲٪ |
+| **دقت کلاس ۰ (Precision)** | ۸۳٪ |
+| **بازیابی کلاس ۰ (Recall)** | ۸۹٪ |
+| **F1-Score کلاس ۰** | ۸۶٪ |
